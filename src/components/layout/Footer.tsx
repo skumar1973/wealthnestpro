@@ -74,12 +74,17 @@ export default function Footer() {
                 <p className="text-sm text-slate-500 dark:text-slate-400 mb-4">Stay connected on our social channels.</p>
                 <div className="flex gap-x-4">
                   {/* Twitter/X Icon  */}
-                  <a href="https://twitter.com" className="p-2 bg-slate-200 hover:bg-slate-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white rounded-full transition-colors" aria-label="Twitter">
-                    <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                  <a href="https://twitter.com" 
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-2 bg-slate-200 hover:bg-slate-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white rounded-full transition-colors" 
+                    aria-label="Twitter"
+                  >
+                    <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
                   </a>
                   {/* Facebook Icon */}
-                  <a 
-                    href="https://www.facebook.com/profile.php?id=61595924676178" 
+                  <a href="https://www.facebook.com/profile.php?id=61595924676178" 
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-2 bg-slate-200 hover:bg-slate-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white rounded-full transition-colors inline-flex items-center justify-center" 
@@ -89,17 +94,29 @@ export default function Footer() {
                       <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12z" />
                     </svg>
                   </a>
-                  {/* WhatsApp Icon
+                  
                   <a 
-                    href="https://wa.me" 
+                    href="https://www.instagram.com/wealthnestpro.in" 
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-2 bg-slate-200 hover:bg-slate-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white rounded-full transition-colors inline-flex items-center justify-center" 
-                    aria-label="WhatsApp"
+                    className="p-2 bg-slate-200 hover:bg-slate-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white rounded-full transition-colors"
+                    aria-label="Instagram"
                   >
                     <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.454L0 24zm6.59-4.846c1.6.95 3.167 1.451 4.796 1.452 5.532 0 10.032-4.502 10.035-10.04.001-2.683-1.04-5.204-2.934-7.1a9.914 9.914 0 00-7.091-2.946c-5.54 0-10.043 4.504-10.046 10.042-.001 1.73.473 3.414 1.373 4.915l-.995 3.633 3.72-.975zm10.741-6.993c-.302-.152-1.791-.883-2.069-.984-.278-.102-.48-.152-.68.151-.2.304-.777.984-.952 1.187-.176.203-.351.228-.653.076-.301-.152-1.272-.469-2.422-1.496-.895-.798-1.5-1.784-1.675-2.088-.175-.304-.019-.468.132-.619.136-.136.302-.354.453-.531.151-.177.202-.303.302-.505.101-.202.051-.38-.025-.531-.076-.152-.68-1.643-.932-2.25-.245-.591-.495-.51-.68-.519-.176-.009-.378-.011-.58-.011-.202 0-.531.076-.809.38-.278.304-1.062 1.039-1.062 2.535 0 1.497 1.088 2.943 1.239 3.146.152.203 2.142 3.272 5.19 4.587.725.313 1.291.5 1.734.641.729.232 1.391.199 1.916.12.584-.087 1.791-.733 2.043-1.442.252-.709.252-1.316.176-1.442-.075-.127-.278-.203-.58-.354z" />
+                      <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 8 0zm0 1.44c2.138 0 2.39.008 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.39-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.282.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.39.046-3.232c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.275.843-.039 1.096-.046 3.233-.046zM8 3.893A4.107 4.107 0 1 0 12.107 8 4.107 4.107 0 0 0 8 3.893zm0 6.775A2.668 2.668 0 1 1 10.668 8 2.668 2.668 0 0 1 8 10.668z"/>
+                      <path d="M12.146 5.146a.5.5 0 1 1 .708-.708.5.5 0 0 1-.708.708z"/>
                     </svg>
+                  </a>
+                  {/* <a
+                    href="https://www.instagram.com/wealthnestpro/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Follow WealthNestPro on Instagram"
+                    className="text-slate-600 hover:text-pink-600
+                              dark:text-slate-300 dark:hover:text-pink-400
+                              transition-colors"
+                  >
+                    <Instagram size={22} />
                   </a> */}
                 </div>
                 <div className="text-sm text-slate-500 dark:text-slate-400 mb-4">
