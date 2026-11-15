@@ -74,7 +74,7 @@ export default function Footer() {
                 <p className="text-sm text-slate-500 dark:text-slate-400 mb-4">Stay connected on our social channels.</p>
                 <div className="flex gap-x-4">
                   {/* Twitter/X Icon  */}
-                  <a href="https://twitter.com" 
+                  <a href="https://x.com/wealthnestpro" 
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-2 bg-slate-200 hover:bg-slate-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-white rounded-full transition-colors" 
