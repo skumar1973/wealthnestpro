@@ -39,12 +39,21 @@ export default function Navbar() {
           className="flex items-center gap-3"
           onClick={() => setMobileOpen(false)}
         >
-         <Image 
-          src="/logo.svg" 
+         {/* <Image 
+          src="/wealthnestpro_logo.png" 
+          // src="/logo.svg" 
           alt="Company Logo" 
           width={80} 
           height={80} 
           priority
+        />          */}
+        <img 
+          src="/wealthnestpro_logo.png" 
+          // src="/logo.svg" 
+          alt="Company Logo" 
+          width={80} 
+          height={80} 
+          className="bg-[#00170d] rounded-lg"
         />
         </Link>
 

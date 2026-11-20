@@ -104,9 +104,9 @@ export default function Hero() {
               </div>
 
               <div className="space-y-4">
-                <div className="grid grid-cols-2 gap-1 ">
+                <div className="grid grid-cols-2 gap-1">
                 {/* Service 1 */}
-                <div className="flex gap-4 rounded-2xl border border-slate-200 p-4">
+                <div className="inline-block flex gap-4 p-4 border border-slate-200 rounded-2xl">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-100">
                     <User className="h-5 w-5 text-teal-700" />
                   </div>
@@ -117,13 +117,13 @@ export default function Hero() {
                     </h3>
 
                     <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-white">
-                      Pratical Lender-side insight.
+                      Pratical Lender-side insight
                     </p>
                   </div>
                 </div>
 
                 {/* Service 2 */}
-                <div className="flex gap-4 rounded-2xl border border-slate-200 p-4">
+                <div className="inline-block flex gap-4 p-4 rounded-2xl border border-slate-200 ">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-50">
                     <Landmark className="h-5 w-5 text-teal-600" />
                   </div>
@@ -134,14 +134,14 @@ export default function Hero() {
                     </h3>
 
                     <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-white">
-                      Wide access across institutions.
+                      Wide access across institutions
                     </p>
                   </div>
                 </div>
                 </div>
                 {/* Service 3 */}
-                 <div className="grid grid-cols-2 gap-1 ">
-                <div className="flex gap-4 rounded-2xl border border-slate-200 p-4">
+                 <div className="grid grid-cols-2 gap-1">
+                <div className="inline-block flex gap-4 p-4 rounded-2xl border border-slate-200 ">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-teal-50">
                     <PiggyBank className="h-5 w-5 text-teal-600" />
                   </div>
@@ -158,7 +158,7 @@ export default function Hero() {
                 </div>
 
                 {/* Service 4 */}
-                <div className="flex gap-4 rounded-2xl border border-slate-200 p-4">
+                <div className="inline-block flex gap-4 p-4 rounded-2xl border border-slate-200">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-slate-100">
                     <HandCoins className="h-5 w-5 text-teal-700" />
                   </div>
@@ -169,7 +169,7 @@ export default function Hero() {
                     </h3>
 
                     <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-white ">
-                      Customer care beyond disbursal.
+                      Customer care beyond disbursal
                     </p>
                   </div>
                 </div>

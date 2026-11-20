@@ -58,9 +58,9 @@ function formatNumber(value: number): string {
 }
 
 export default function EmiCalculator() {
-  const [loanAmount, setLoanAmount] = useState("1000000");
-  const [interestRate, setInterestRate] = useState("10");
-  const [tenureYears, setTenureYears] = useState("5");
+  const [loanAmount, setLoanAmount] = useState("10000000");
+  const [interestRate, setInterestRate] = useState("8");
+  const [tenureYears, setTenureYears] = useState("20");
 
   const result = useMemo(() => {
     const principal = Number(loanAmount);
@@ -88,9 +88,9 @@ export default function EmiCalculator() {
   }, [loanAmount, interestRate, tenureYears]);
 
   function resetCalculator() {
-    setLoanAmount("1000000");
-    setInterestRate("10");
-    setTenureYears("5");
+    setLoanAmount("10000000");
+    setInterestRate("8");
+    setTenureYears("20");
   }
 
   return (
@@ -142,7 +142,7 @@ export default function EmiCalculator() {
                   type="number"
                   min="1"
                   max="100000000"
-                  step="1000"
+                  step="50000"
                   value={loanAmount}
                   onChange={(event) => setLoanAmount(event.target.value)}
                   className="w-full rounded-xl border border-slate-300 bg-white py-3 pl-9 pr-4 text-base text-slate-900 outline-none transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"

@@ -289,7 +289,7 @@ export default function LoanPrepaymentCalculator() {
                   id="outstanding"
                   type="number"
                   min="1"
-                  step="1000"
+                  step="10000"
                   value={outstanding}
                   onChange={(event) =>
                     setOutstanding(event.target.value)
