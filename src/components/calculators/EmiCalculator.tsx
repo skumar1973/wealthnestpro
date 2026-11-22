@@ -140,7 +140,7 @@ export default function EmiCalculator() {
                 <input
                   id="loanAmount"
                   type="number"
-                  min="1"
+                  min="50000"
                   max="100000000"
                   step="50000"
                   value={loanAmount}

@@ -53,7 +53,7 @@ export default function Navbar() {
           alt="Company Logo" 
           width={80} 
           height={80} 
-          className="bg-[#00170d] rounded-lg"
+          className="bg-[#002227] rounded-lg"
         />
         </Link>
 

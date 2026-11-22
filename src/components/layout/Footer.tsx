@@ -67,7 +67,7 @@ export default function Footer() {
               <li><a href="/privacy-policy" className="hover:text-slate-900 dark:hover:text-white transition-colors">Privacy Policy</a></li>
               <li><a href="/terms" className="hover:text-slate-900 dark:hover:text-white transition-colors">Terms & Conditions</a></li>
               <li><a href="/disclaimer" className="hover:text-slate-900 dark:hover:text-white transition-colors">Disclaimer</a></li>
-              <li><a href="/admin/login" className="hover:text-slate-900 dark:hover:text-white transition-colors">moderator</a></li>
+              <li><a href="/admin/login" className="hover:text-slate-900 dark:hover:text-white transition-colors">Moderator</a></li>
             </ul>
           </div>
           {/* Column 3: Follow Us */}
